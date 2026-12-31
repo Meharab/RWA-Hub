@@ -21,7 +21,7 @@
     "chai-tracker": "^1.2.1",
     "hardhat": "^3.13.0",
     "lodash": "^4.17.21",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.7",
     "web3": "^4.16.0"
   },
   "engines": {
